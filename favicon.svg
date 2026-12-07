@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Складчина">
+  <rect width="32" height="32" rx="2.5" fill="#24503a"/>
+  <g transform="translate(16 26)">
+    <path d="M0 0C-4.2-1.8-6.6-4.8-7-9" fill="none" stroke="#f0c24e" stroke-width="1.7"
+          stroke-linecap="round"/>
+    <path d="M0 0C4.2-1.8 6.6-4.8 7-9" fill="none" stroke="#f0c24e" stroke-width="1.7"
+          stroke-linecap="round"/>
+    <path d="M0 0V-22" fill="none" stroke="#f0c24e" stroke-width="1.7" stroke-linecap="round"/>
+    <g fill="#f0c24e" stroke="none">
+      <ellipse cx="-3.4" cy="-9" rx="2.7" ry="4.2" transform="rotate(-30 -3.4 -9)"/>
+      <ellipse cx="3.4" cy="-9" rx="2.7" ry="4.2" transform="rotate(30 3.4 -9)"/>
+      <ellipse cx="-3.5" cy="-15" rx="2.6" ry="4" transform="rotate(-30 -3.5 -15)"/>
+      <ellipse cx="3.5" cy="-15" rx="2.6" ry="4" transform="rotate(30 3.5 -15)"/>
+      <ellipse cx="0" cy="-21.4" rx="2.3" ry="3.8"/>
+    </g>
+  </g>
+  <rect x="8.2" y="21.8" width="15.6" height="3.6" rx=".9" fill="#f7f8f1"/>
+  <path d="M14.6 21.1h2.8v5h-2.8z" fill="#f0c24e" stroke="#24503a" stroke-width=".7"/>
+</svg>
